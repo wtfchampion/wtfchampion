@@ -60,36 +60,22 @@ I build practical software — from Windows desktop applications and automation 
 
 ---
 
-## 📊 GitHub Activity
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<a href="https://github.com/wtfchampion">
-<img width="49%" src="https://github-readme-stats.shion.dev/api?username=wtfchampion&theme=github_dark&show_icons=true&hide_border=true&include_all_commits=true" alt="Champion's GitHub Stats"/>
-</a>
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=wtfchampion&show_icons=true&include_all_commits=true&hide_border=true&theme=github_dark" alt="Champion's GitHub Statistics"/>
 
-<a href="https://github.com/wtfchampion">
-<img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=wtfchampion&theme=github_dark&hide_border=true&layout=compact" alt="Most Used Languages"/>
-</a>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=wtfchampion&layout=compact&hide_border=true&theme=github_dark" alt="Most Used Languages"/>
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=wtfchampion&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak"/>
+
+</div>
 
 <br/><br/>
 
 <img width="75%" src="https://streak-stats.demolab.com/?user=wtfchampion&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak"/>
-
-</div>
-
----
-
-<div align="center">
-
-### 🌌 Thanks for visiting!
-
-**Code. Create. Automate. Repeat.**
-
-<a href="https://github.com/wtfchampion?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:1F6FEB,100:0D1117&height=120&section=footer&animation=fadeIn"/>
 
 </div>
