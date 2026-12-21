@@ -10,7 +10,7 @@
 
 **Student & Software Developer**
 
-I turn ideas into practical software — from Windows desktop applications and automation tools to bots and local AI systems.
+I build practical software — from Windows desktop applications and automation tools to bots and local AI systems.
 
 <br/>
 
@@ -23,16 +23,16 @@ I turn ideas into practical software — from Windows desktop applications and a
 
 ---
 
-## ⚡ What I Build
+## ⚡ What I Do
 
-- **Desktop Applications** — Modern Windows software with custom interfaces and useful features.
-- **Automation & Bots** — Tools that eliminate repetitive tasks and simplify workflows.
-- **Local AI Systems** — Working with local LLMs, AI agents, and MCP integrations.
-- **Developer Tools** — Building software that makes everyday development easier.
+- **Desktop Development** — Creating functional and polished Windows applications.
+- **Automation & Bots** — Building tools that simplify repetitive tasks.
+- **Local AI** — Working with local LLMs, AI agents, and MCP integrations.
+- **Software Engineering** — Designing and building practical software solutions.
 
 ---
 
-## 🧰 Tech Stack
+## 🧰 My Tech Stack
 
 **Languages**
 
@@ -43,7 +43,7 @@ I turn ideas into practical software — from Windows desktop applications and a
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
 </p>
 
-**Frameworks & Database**
+**Frameworks & Databases**
 
 <p>
 <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
@@ -64,11 +64,17 @@ I turn ideas into practical software — from Windows desktop applications and a
 
 <div align="center">
 
-<img width="80%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=wtfchampion&layout=compact&langs_count=8&theme=github_dark&hide_border=true" alt="Most Used Languages"/>
+<a href="https://github.com/wtfchampion">
+<img width="49%" src="https://github-readme-stats.shion.dev/api?username=wtfchampion&theme=github_dark&show_icons=true&hide_border=true&include_all_commits=true" alt="Champion's GitHub Stats"/>
+</a>
+
+<a href="https://github.com/wtfchampion">
+<img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=wtfchampion&theme=github_dark&hide_border=true&layout=compact" alt="Most Used Languages"/>
+</a>
 
 <br/><br/>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=wtfchampion&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak"/>
+<img width="75%" src="https://streak-stats.demolab.com/?user=wtfchampion&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak"/>
 
 </div>
 
@@ -76,9 +82,9 @@ I turn ideas into practical software — from Windows desktop applications and a
 
 <div align="center">
 
-### 🌌 Thanks for stopping by!
+### 🌌 Thanks for visiting!
 
-*Code. Create. Automate. Repeat.*
+**Code. Create. Automate. Repeat.**
 
 <a href="https://github.com/wtfchampion?tab=repositories">
 <img src="https://img.shields.io/badge/Explore_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
