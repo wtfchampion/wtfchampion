@@ -73,9 +73,3 @@ I build practical software — from Windows desktop applications and automation 
 <img width="75%" src="https://streak-stats.demolab.com?user=wtfchampion&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak"/>
 
 </div>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com/?user=wtfchampion&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak"/>
-
-</div>
